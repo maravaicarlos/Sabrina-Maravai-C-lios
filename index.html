@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabrina Maravai Cílios</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Início</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#his">História</a></li>
+                <li><a href="#ft">Galeria</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero reveal">
+        <div class="hero-text">
+            <h1>Realce seu olhar com cílios perfeitos</h1>
+            <p>Alongamento de cílios com acabamento natural, conforto e durabilidade.</p>
+            <a href="https://wa.me/5548999999999" class="btn">
+                Agendar agora
+            </a>
+        </div>
+
+        <div class="hero-img">
+            <img src="img/e1a84655-61ae-495b-9c9d-b62e50f2c9e1.jpg" alt="Cílios">
+        </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="servicos reveal" id="servicos">
+        <h2>Serviços</h2>
+        <p class="subtitulo">Escolha o estilo ideal para valorizar seu olhar</p>
+
+        <div class="cards">
+            <div class="card reveal">
+                <h3>Clássico</h3>
+                <p>Efeito natural, ideal para o dia a dia.</p>
+            </div>
+
+            <div class="card reveal">
+                <h3>Volume Brasileiro</h3>
+                <p>Mais volume e destaque com leveza.</p>
+            </div>
+
+            <div class="card reveal">
+                <h3>Volume Russo</h3>
+                <p>Olhar marcante e cheio.</p>
+            </div>
+
+            <div class="card reveal">
+                <h3>Lash Lifting</h3>
+                <p>Curvatura natural sem extensão.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section class="historia reveal" id="his">
+        <center><div class="hero-text">
+            <h2>Minha História</h2>
+            <p>
+                Transformando olhares com carinho, técnica e dedicação para realçar a beleza única de cada cliente.
+            </p>
+        </div></center>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="gallery reveal" id="ft">
+        <div class="container">
+            <h2>Resultados Reais</h2>
+            <p>Confira alguns dos trabalhos realizados com carinho e perfeição.</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="img/1.jpeg" alt="Extensão de cílios volume brasileiro">
+                    <div class="overlay">Volume Brasileiro</div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="img/2.jpeg" alt="Extensão de cílios clássico">
+                    <div class="overlay">Clássico</div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="img/3.jpg" alt="Extensão de cílios volume russo">
+                    <div class="overlay">Volume Russo</div>
+                </div>
+
+                <div class="gallery-item reveal">
+                    <img src="img/4.jpg" alt="Lash Lifting">
+                    <div class="overlay">Lash Lifting</div>
+                </div>
+            </div>
+
+            <a href="https://www.instagram.com/sabrinamaravai/" class="gallery-btn" target="_blank">
+                Ver mais no Instagram
+            </a>
+        </div>
+    </section>
+
+    <!-- BOTÃO WHATSAPP -->
+    <a href="https://wa.me/5548999999999?text=Olá%20quero%20agendar%20um%20horário"
+       class="whatsapp-float"
+       target="_blank">
+        <img src="img/whats.png" alt="WhatsApp">
+    </a>
+
+    <!-- BOTÃO LOCALIZAÇÃO -->
+    <a href="https://www.google.com/maps/place/R.+Sebasti%C3%A3o+Tol%C3%AAdo+dos+Santos,+216,+Sider%C3%B3polis+-+SC,+88860-000/"
+       class="loc-float"
+       target="_blank">
+        <img src="img/loca.png" alt="Localização">
+    </a>
+
+    <footer class="footer">
+    <h3>Sabrina Maravai Cílios</h3>
+    <p>Realçando sua beleza com delicadeza e profissionalismo.</p>
+
+    <div class="footer-links">
+        <a href="https://www.instagram.com/sabrinamaravai/" target="_blank">Instagram</a>
+        <a href="https://wa.me/5548999999999" target="_blank">WhatsApp</a>
+    </div>
+
+    <span>© 2026 Todos os direitos reservados</span>
+</footer>
+
+    <!-- SCRIPT ANIMAÇÃO -->
+    <script>
+const reveals = document.querySelectorAll('.reveal');
+
+function revealOnScroll() {
+    reveals.forEach(element => {
+        const windowHeight = window.innerHeight;
+        const elementTop = element.getBoundingClientRect().top;
+
+        if (elementTop < windowHeight - 100) {
+            element.classList.add('active');
+        }
+    });
+}
+
+window.addEventListener('scroll', revealOnScroll);
+revealOnScroll();
+</script>
+
+<script>
+const menuLinks = document.querySelectorAll('.menu a');
+
+menuLinks.forEach(link => {
+    link.addEventListener('click', () => {
+        menuLinks.forEach(item => item.classList.remove('active'));
+        link.classList.add('active');
+    });
+});
+</script>
+
+</body>
+</html>
+
